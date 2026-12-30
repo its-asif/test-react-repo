@@ -1,6 +1,6 @@
-const { useState } = React;
+import { useState } from "react";
 
-function App() {
+export default function App() {
   const [count, setCount] = useState(0);
 
   return (
@@ -15,9 +15,3 @@ function App() {
     </div>
   );
 }
-
-const root = ReactDOM.createRoot(
-  document.getElementById("root")
-);
-
-root.render(<App />);
